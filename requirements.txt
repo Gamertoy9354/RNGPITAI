@@ -1,0 +1,14 @@
+flask
+flask-cors
+sentence-transformers
+torch
+transformers
+chromadb
+openai
+supabase>=2.5.0
+numpy
+requests
+python-dotenv
+websockets
+greenlet
+edge-tts

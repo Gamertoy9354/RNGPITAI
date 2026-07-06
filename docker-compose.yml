@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  chatbot:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    restart: always
+    volumes:
+      - ./data:/app/data
+      - model_cache:/app/model_cache
+
+volumes:
+  model_cache:
